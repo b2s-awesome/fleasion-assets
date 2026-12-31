@@ -1,0 +1,800 @@
+{
+  "replacement_rules": [
+    {
+      "type": "group",
+      "name": "Portal cleanup (rocks, meshes, images)",
+      "expanded": false,
+      "children": [
+        {
+          "name": "Portal Image Cleanup",
+          "replace_ids": [
+            1084999891,
+            9721611825,
+            7837704800,
+            9760500840,
+            11505437937,
+            6679618752,
+            115987600976732,
+            75691495314927,
+            80333987758391,
+            779779034,
+            11472671285,
+            11460359308,
+            1084976679,
+            11492870634,
+            10472974536,
+            11517935503,
+            10472990183,
+            11197917329,
+            9087858527,
+            10331893022,
+            78916416165713,
+            3029306948,
+            76913156933878,
+            10536437810,
+            10874188963,
+            7994629137,
+            10762653221,
+            8466767701,
+            7216855914,
+            11536435403,
+            11187665050,
+            11518060690,
+            11548034018,
+            11518019293,
+            9659478878,
+            11547621182,
+            11547974831,
+            9181472195,
+            11554581930,
+            11187906867,
+            11546611176,
+            8050136743,
+            8030746658,
+            8037636142,
+            9731160076,
+            11608969364,
+            6572632309,
+            9709779092,
+            11611204132,
+            290434402,
+            11608623406,
+            8844906383,
+            8845024159,
+            10561140814,
+            11608704051,
+            8268137540,
+            11609020974
+          ],
+          "mode": "id",
+          "enabled": true,
+          "with_id": 97607013681812
+        },
+        {
+          "name": "Portal Rocks Removal",
+          "replace_ids": [
+            11522664803,
+            11522662841,
+            11522671059,
+            11522672792,
+            11522672069,
+            11522648126,
+            11522674977,
+            11522673605,
+            11522675994
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Portal Meshes Removal",
+          "replace_ids": [
+            10789123424,
+            9284463563,
+            8916838445,
+            10442978564,
+            10491549057,
+            8917398280,
+            10477354824,
+            10477354926,
+            10477354825,
+            10477354918
+          ],
+          "mode": "id",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Fox Lamp test codes",
+      "expanded": false,
+      "children": [
+        {
+          "name": "AA (12934761148)",
+          "replace_ids": [
+            12934761148
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AA.png"
+        },
+        {
+          "name": "AC (13220662317)",
+          "replace_ids": [
+            13220662317
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AC.png"
+        },
+        {
+          "name": "AE (13127764011)",
+          "replace_ids": [
+            13127764011
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AE.png"
+        },
+        {
+          "name": "AF (13386858482)",
+          "replace_ids": [
+            13386858482
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AF.png"
+        },
+        {
+          "name": "AJ (13387960381)",
+          "replace_ids": [
+            13387960381
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AJ.png"
+        },
+        {
+          "name": "AK (13127698536)",
+          "replace_ids": [
+            13127698536
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AK.png"
+        },
+        {
+          "name": "AP (12991508490)",
+          "replace_ids": [
+            12991508490
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AP.png"
+        },
+        {
+          "name": "AR (14701113275)",
+          "replace_ids": [
+            14701113275
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AR.png"
+        },
+        {
+          "name": "AT (13105475853)",
+          "replace_ids": [
+            13105475853
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/AT.png"
+        },
+        {
+          "name": "A4 (13293819752)",
+          "replace_ids": [
+            13293819752
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/A4.png"
+        },
+        {
+          "name": "CA (13291866458)",
+          "replace_ids": [
+            13291866458
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CA.png"
+        },
+        {
+          "name": "CC (13292221548)",
+          "replace_ids": [
+            13292221548
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CC.png"
+        },
+        {
+          "name": "CE (14701194543)",
+          "replace_ids": [
+            14701194543
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CE.png"
+        },
+        {
+          "name": "CF (13253625249)",
+          "replace_ids": [
+            13253625249
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CF.png"
+        },
+        {
+          "name": "CJ (13317367457)",
+          "replace_ids": [
+            13317367457
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CJ.png"
+        },
+        {
+          "name": "CK (13197708167)",
+          "replace_ids": [
+            13197708167
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CK.png"
+        },
+        {
+          "name": "CP (13319830205)",
+          "replace_ids": [
+            13319830205
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CP.png"
+        },
+        {
+          "name": "CR (13203671936)",
+          "replace_ids": [
+            13203671936
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CR.png"
+        },
+        {
+          "name": "CT (12864456089)",
+          "replace_ids": [
+            12864456089
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/CT.png"
+        },
+        {
+          "name": "C4 (13734357071)",
+          "replace_ids": [
+            13734357071
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/C4.png"
+        },
+        {
+          "name": "EA (13195779214)",
+          "replace_ids": [
+            13195779214
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EA.png"
+        },
+        {
+          "name": "EC (14884640722)",
+          "replace_ids": [
+            14884640722
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EC.png"
+        },
+        {
+          "name": "EE (13882537594)",
+          "replace_ids": [
+            13882537594
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EE.png"
+        },
+        {
+          "name": "EF (13821091893)",
+          "replace_ids": [
+            13821091893
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EF.png"
+        },
+        {
+          "name": "EJ (15244271741)",
+          "replace_ids": [
+            15244271741
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EJ.png"
+        },
+        {
+          "name": "EK (15244557800)",
+          "replace_ids": [
+            15244557800
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EK.png"
+        },
+        {
+          "name": "EP (13681453553)",
+          "replace_ids": [
+            13681453553
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/EP.png"
+        },
+        {
+          "name": "ER (15413242359)",
+          "replace_ids": [
+            15413242359
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/ER.png"
+        },
+        {
+          "name": "ET (13726398701)",
+          "replace_ids": [
+            13726398701
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/ET.png"
+        },
+        {
+          "name": "E4 (13734332372)",
+          "replace_ids": [
+            13734332372
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/E4.png"
+        },
+        {
+          "name": "FA (14794895689)",
+          "replace_ids": [
+            14794895689
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FA.png"
+        },
+        {
+          "name": "FC (14786126866)",
+          "replace_ids": [
+            14786126866
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FC.png"
+        },
+        {
+          "name": "FE (15381484981)",
+          "replace_ids": [
+            15381484981
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FE.png"
+        },
+        {
+          "name": "FF (17651604559)",
+          "replace_ids": [
+            17651604559
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FF.png"
+        },
+        {
+          "name": "FJ (13398555541)",
+          "replace_ids": [
+            13398555541
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FJ.png"
+        },
+        {
+          "name": "FK (13380253135)",
+          "replace_ids": [
+            13380253135
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FK.png"
+        },
+        {
+          "name": "FP (7168841973)",
+          "replace_ids": [
+            7168841973
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FP.png"
+        },
+        {
+          "name": "FR (11026658044)",
+          "replace_ids": [
+            11026658044
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FR.png"
+        },
+        {
+          "name": "FT (13778319879)",
+          "replace_ids": [
+            13778319879
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/FT.png"
+        },
+        {
+          "name": "F4 (13673436547)",
+          "replace_ids": [
+            13673436547
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/F4.png"
+        },
+        {
+          "name": "JA (15406257291)",
+          "replace_ids": [
+            15406257291
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JA.png"
+        },
+        {
+          "name": "JC (15294120337)",
+          "replace_ids": [
+            15294120337
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JC.png"
+        },
+        {
+          "name": "JE (15405751004)",
+          "replace_ids": [
+            15405751004
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JE.png"
+        },
+        {
+          "name": "JF (15406248033)",
+          "replace_ids": [
+            15406248033
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JF.png"
+        },
+        {
+          "name": "JJ (15405768054)",
+          "replace_ids": [
+            15405768054
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JJ.png"
+        },
+        {
+          "name": "JK (13106382374)",
+          "replace_ids": [
+            13106382374
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JK.png"
+        },
+        {
+          "name": "JP (15405991412)",
+          "replace_ids": [
+            15405991412
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JP.png"
+        },
+        {
+          "name": "JR (15294104886)",
+          "replace_ids": [
+            15294104886
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JR.png"
+        },
+        {
+          "name": "JT (14794442335)",
+          "replace_ids": [
+            14794442335
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/JT.png"
+        },
+        {
+          "name": "J4 (13469932784)",
+          "replace_ids": [
+            13469932784
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/J4.png"
+        },
+        {
+          "name": "KA (13195785094)",
+          "replace_ids": [
+            13195785094
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KA.png"
+        },
+        {
+          "name": "KC (13105182309)",
+          "replace_ids": [
+            13105182309
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KC.png"
+        },
+        {
+          "name": "KE (11133563100)",
+          "replace_ids": [
+            11133563100
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KE.png"
+        },
+        {
+          "name": "KF (13164685009)",
+          "replace_ids": [
+            13164685009
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KF.png"
+        },
+        {
+          "name": "KJ (11759396824)",
+          "replace_ids": [
+            11759396824
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KJ.png"
+        },
+        {
+          "name": "KK (13127731107)",
+          "replace_ids": [
+            13127731107
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KK.png"
+        },
+        {
+          "name": "KP (13395479051)",
+          "replace_ids": [
+            13395479051
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KP.png"
+        },
+        {
+          "name": "KR (11503727043)",
+          "replace_ids": [
+            11503727043
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KR.png"
+        },
+        {
+          "name": "KT (18850052598)",
+          "replace_ids": [
+            18850052598
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/KT.png"
+        },
+        {
+          "name": "K4 (12859407730)",
+          "replace_ids": [
+            12859407730
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/K4.png"
+        },
+        {
+          "name": "PA (16861434900)",
+          "replace_ids": [
+            16861434900
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PA.png"
+        },
+        {
+          "name": "PC (18771266258)",
+          "replace_ids": [
+            18771266258
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PC.png"
+        },
+        {
+          "name": "PE (18837213899)",
+          "replace_ids": [
+            18837213899
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PE.png"
+        },
+        {
+          "name": "PF (18849987841)",
+          "replace_ids": [
+            18849987841
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PF.png"
+        },
+        {
+          "name": "PJ (18758904407)",
+          "replace_ids": [
+            18758904407
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PJ.png"
+        },
+        {
+          "name": "PK (18510134527)",
+          "replace_ids": [
+            18510134527
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PK.png"
+        },
+        {
+          "name": "PP (17651708202)",
+          "replace_ids": [
+            17651708202
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PP.png"
+        },
+        {
+          "name": "PR (13681366618)",
+          "replace_ids": [
+            13681366618
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PR.png"
+        },
+        {
+          "name": "PT (16861408760)",
+          "replace_ids": [
+            16861408760
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/PT.png"
+        },
+        {
+          "name": "P4 (7556244791)",
+          "replace_ids": [
+            7556244791
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/P4.png"
+        },
+        {
+          "name": "RA (10368391638)",
+          "replace_ids": [
+            10368391638
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/RA.png"
+        },
+        {
+          "name": "RC (10368392394)",
+          "replace_ids": [
+            10368392394
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/RC.png"
+        },
+        {
+          "name": "RE (12907658987)",
+          "replace_ids": [
+            12907658987
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/RE.png"
+        },
+        {
+          "name": "RF (13812380680)",
+          "replace_ids": [
+            13812380680
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/RF.png"
+        },
+        {
+          "name": "RJ (14425152774)",
+          "replace_ids": [
+            14425152774
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/RJ.png"
+        },
+        {
+          "name": "RK (6910301489)",
+          "replace_ids": [
+            6910301489
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/83164d7209d5bd72e69240cf0a985a5f1464c730/blox-fruits/fox-lamp-test/RK.png"
+        }
+      ]
+    }
+  ]
+}
