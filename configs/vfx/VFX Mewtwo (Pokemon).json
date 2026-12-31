@@ -2151,6 +2151,140 @@
           ]
         }
       ]
+    },
+    {
+      "type": "group",
+      "name": "Portal V skies",
+      "expanded": false,
+      "children": [
+        {
+          "name": "Portal V sky side",
+          "replace_ids": [
+            234281919,
+            234281934,
+            234281972,
+            234282002
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/side.png"
+        },
+        {
+          "name": "Portal V sky up",
+          "replace_ids": [
+            234282025
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/up.png"
+        },
+        {
+          "name": "Portal V sky down",
+          "replace_ids": [
+            234281951
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/down.png"
+        },
+        {
+          "name": "Yellow Portal V sky side",
+          "replace_ids": [
+            1013849,
+            1013850,
+            1013851,
+            1013852
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/side.png"
+        },
+        {
+          "name": "Yellow Portal V sky up",
+          "replace_ids": [
+            1013854
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/up.png"
+        },
+        {
+          "name": "Yellow Portal V sky down",
+          "replace_ids": [
+            1013853
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/down.png"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Main Blox Fruits skies (off by default)",
+      "expanded": false,
+      "children": [
+        {
+          "name": "Main sky 1 side",
+          "replace_ids": [
+            591057625,
+            591057861,
+            591058104,
+            591058823
+          ],
+          "mode": "cdn",
+          "enabled": false,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/side.png"
+        },
+        {
+          "name": "Main sky 1 up",
+          "replace_ids": [
+            591059642
+          ],
+          "mode": "cdn",
+          "enabled": false,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/up.png"
+        },
+        {
+          "name": "Main sky 1 down",
+          "replace_ids": [
+            591059876
+          ],
+          "mode": "cdn",
+          "enabled": false,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/down.png"
+        },
+        {
+          "name": "Main sky 2 side",
+          "replace_ids": [
+            479712892,
+            479712776,
+            479713047,
+            479712644
+          ],
+          "mode": "cdn",
+          "enabled": false,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/side.png"
+        },
+        {
+          "name": "Main sky 2 up",
+          "replace_ids": [
+            479713195
+          ],
+          "mode": "cdn",
+          "enabled": false,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/up.png"
+        },
+        {
+          "name": "Main sky 2 down",
+          "replace_ids": [
+            479712702
+          ],
+          "mode": "cdn",
+          "enabled": false,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/e80c6d57811c16240081f022a2371a8ecf74b982/sky/mewtwo/down.png"
+        }
+      ]
     }
   ]
 }
