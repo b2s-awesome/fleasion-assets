@@ -17,7 +17,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-triple-katana.png"
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-triple-katana.png?v=2"
             },
             {
               "name": "True Triple Katana 1",
@@ -357,7 +357,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-cursed-dual-katana.png"
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-cursed-dual-katana.png?v=2"
             },
             {
               "name": "Cursed Dual Katana 1",
@@ -670,7 +670,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-fox-lamp.png"
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-fox-lamp.png?v=2"
             },
             {
               "name": "Fox Lamp 1",
@@ -1082,7 +1082,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-rumble.png"
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-rumble.png?v=2"
             },
             {
               "name": "Rumble 1",
@@ -1692,7 +1692,7 @@
               ],
               "mode": "cdn",
               "enabled": true,
-              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-portal.png"
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-portal.png?v=2"
             },
             {
               "name": "Portal 1",
