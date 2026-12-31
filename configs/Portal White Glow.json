@@ -149,20 +149,11 @@
         {
           "name": "Portal Icon",
           "replace_ids": [
-            114914780752454
+            105129273008870
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/portal/white-glow/icon-1.png"
-        },
-        {
-          "name": "Portal Icon (second sheet)",
-          "replace_ids": [
-            127042725520668
-          ],
-          "mode": "cdn",
-          "enabled": true,
-          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/portal/white-glow/icon-2.png"
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/portal/white-glow/icons.png"
         }
       ]
     }
