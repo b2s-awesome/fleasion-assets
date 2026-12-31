@@ -223,6 +223,43 @@
     },
     {
       "type": "group",
+      "name": "Yellow Portal V sky",
+      "expanded": false,
+      "children": [
+        {
+          "name": "Yellow Portal V sky side",
+          "replace_ids": [
+            1013849,
+            1013850,
+            1013851,
+            1013852
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/sky/light-blue-white/side.png"
+        },
+        {
+          "name": "Yellow Portal V sky up",
+          "replace_ids": [
+            1013854
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/sky/light-blue-white/up.png"
+        },
+        {
+          "name": "Yellow Portal V sky down",
+          "replace_ids": [
+            1013853
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/sky/light-blue-white/down.png"
+        }
+      ]
+    },
+    {
+      "type": "group",
       "name": "Main Blox Fruits skies (off by default)",
       "expanded": false,
       "children": [
@@ -281,36 +318,6 @@
           "name": "Main sky 2 down",
           "replace_ids": [
             479712702
-          ],
-          "mode": "cdn",
-          "enabled": false,
-          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/sky/light-blue-white/down.png"
-        },
-        {
-          "name": "Golden sky side",
-          "replace_ids": [
-            1013849,
-            1013850,
-            1013851,
-            1013852
-          ],
-          "mode": "cdn",
-          "enabled": false,
-          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/sky/light-blue-white/side.png"
-        },
-        {
-          "name": "Golden sky up",
-          "replace_ids": [
-            1013854
-          ],
-          "mode": "cdn",
-          "enabled": false,
-          "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/sky/light-blue-white/up.png"
-        },
-        {
-          "name": "Golden sky down",
-          "replace_ids": [
-            1013853
           ],
           "mode": "cdn",
           "enabled": false,
