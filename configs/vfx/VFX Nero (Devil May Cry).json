@@ -1,0 +1,2060 @@
+{
+  "replacement_rules": [
+    {
+      "type": "group",
+      "name": "Nero (Devil May Cry)",
+      "expanded": true,
+      "children": [
+        {
+          "type": "group",
+          "name": "True Triple Katana",
+          "expanded": false,
+          "children": [
+            {
+              "name": "True Triple Katana icon",
+              "replace_ids": [
+                121730104888739
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-triple-katana.png"
+            },
+            {
+              "name": "True Triple Katana 1",
+              "replace_ids": [
+                16861560848
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16861560848.png"
+            },
+            {
+              "name": "True Triple Katana 2",
+              "replace_ids": [
+                16861489713
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16861489713.png"
+            },
+            {
+              "name": "True Triple Katana 3",
+              "replace_ids": [
+                16860947377
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16860947377.png"
+            },
+            {
+              "name": "True Triple Katana 4",
+              "replace_ids": [
+                13403638699
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13403638699.png"
+            },
+            {
+              "name": "True Triple Katana 5",
+              "replace_ids": [
+                13398805538
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13398805538.png"
+            },
+            {
+              "name": "True Triple Katana 6",
+              "replace_ids": [
+                13398737719
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13398737719.png"
+            },
+            {
+              "name": "True Triple Katana 7",
+              "replace_ids": [
+                13398626797
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13398626797.png"
+            },
+            {
+              "name": "True Triple Katana 8",
+              "replace_ids": [
+                13395453034
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13395453034.png"
+            },
+            {
+              "name": "True Triple Katana 9",
+              "replace_ids": [
+                13395423415
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13395423415.png"
+            },
+            {
+              "name": "True Triple Katana 10",
+              "replace_ids": [
+                13388299052
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13388299052.png"
+            },
+            {
+              "name": "True Triple Katana 11",
+              "replace_ids": [
+                13380601033
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13380601033.png"
+            },
+            {
+              "name": "True Triple Katana 12",
+              "replace_ids": [
+                13380336960
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13380336960.png"
+            },
+            {
+              "name": "True Triple Katana 13",
+              "replace_ids": [
+                13379238019
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13379238019.png"
+            },
+            {
+              "name": "True Triple Katana 14",
+              "replace_ids": [
+                13378691792
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13378691792.png"
+            },
+            {
+              "name": "True Triple Katana 15",
+              "replace_ids": [
+                13378639290
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13378639290.png"
+            },
+            {
+              "name": "True Triple Katana 16",
+              "replace_ids": [
+                13292295432
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13292295432.png"
+            },
+            {
+              "name": "True Triple Katana 17",
+              "replace_ids": [
+                13266625961
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13266625961.png"
+            },
+            {
+              "name": "True Triple Katana 18",
+              "replace_ids": [
+                12967173460
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12967173460.png"
+            },
+            {
+              "name": "True Triple Katana 19",
+              "replace_ids": [
+                12867876828
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12867876828.png"
+            },
+            {
+              "name": "True Triple Katana 20",
+              "replace_ids": [
+                12867668045
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12867668045.png"
+            },
+            {
+              "name": "True Triple Katana 21",
+              "replace_ids": [
+                12856232690
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12856232690.png"
+            },
+            {
+              "name": "True Triple Katana 22",
+              "replace_ids": [
+                11978273841
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11978273841.png"
+            },
+            {
+              "name": "True Triple Katana 23",
+              "replace_ids": [
+                11505137329
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11505137329.png"
+            },
+            {
+              "name": "True Triple Katana 24",
+              "replace_ids": [
+                11133601425
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11133601425.png"
+            },
+            {
+              "name": "True Triple Katana 25",
+              "replace_ids": [
+                9899987630
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/9899987630.png"
+            },
+            {
+              "name": "True Triple Katana 26",
+              "replace_ids": [
+                9732292273
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/9732292273.png"
+            },
+            {
+              "name": "True Triple Katana 27",
+              "replace_ids": [
+                9732280828
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/9732280828.png"
+            },
+            {
+              "name": "True Triple Katana 28",
+              "replace_ids": [
+                13445835817
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13445835817.png"
+            },
+            {
+              "name": "True Triple Katana 29",
+              "replace_ids": [
+                13430952047
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13430952047.png"
+            },
+            {
+              "name": "True Triple Katana 30",
+              "replace_ids": [
+                12597716531
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12597716531.png"
+            },
+            {
+              "name": "True Triple Katana 31",
+              "replace_ids": [
+                10368392394
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/10368392394.png"
+            },
+            {
+              "name": "True Triple Katana 32",
+              "replace_ids": [
+                10368391638
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/10368391638.png"
+            },
+            {
+              "name": "True Triple Katana 33",
+              "replace_ids": [
+                9886434090
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/9886434090.png"
+            },
+            {
+              "name": "True Triple Katana 34",
+              "replace_ids": [
+                8077816591
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/8077816591.png"
+            },
+            {
+              "name": "True Triple Katana 35",
+              "replace_ids": [
+                7488323191
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7488323191.png"
+            },
+            {
+              "name": "True Triple Katana 36",
+              "replace_ids": [
+                2347752759
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/2347752759.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Cursed Dual Katana",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Cursed Dual Katana icon",
+              "replace_ids": [
+                71600490378919
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-cursed-dual-katana.png"
+            },
+            {
+              "name": "Cursed Dual Katana 1",
+              "replace_ids": [
+                126519364920734
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/126519364920734.png"
+            },
+            {
+              "name": "Cursed Dual Katana 2",
+              "replace_ids": [
+                80108931918632
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/80108931918632.png"
+            },
+            {
+              "name": "Cursed Dual Katana 3",
+              "replace_ids": [
+                12907658987
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12907658987.png"
+            },
+            {
+              "name": "Cursed Dual Katana 4",
+              "replace_ids": [
+                9324968005
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/9324968005.png"
+            },
+            {
+              "name": "Cursed Dual Katana 5",
+              "replace_ids": [
+                9164980520
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/9164980520.png"
+            },
+            {
+              "name": "Cursed Dual Katana 6",
+              "replace_ids": [
+                8708637750
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/8708637750.png"
+            },
+            {
+              "name": "Cursed Dual Katana 7",
+              "replace_ids": [
+                8620925663
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/8620925663.png"
+            },
+            {
+              "name": "Cursed Dual Katana 8",
+              "replace_ids": [
+                7954408842
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7954408842.png"
+            },
+            {
+              "name": "Cursed Dual Katana 9",
+              "replace_ids": [
+                7757891416
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7757891416.png"
+            },
+            {
+              "name": "Cursed Dual Katana 10",
+              "replace_ids": [
+                7252696321
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7252696321.png"
+            },
+            {
+              "name": "Cursed Dual Katana 11",
+              "replace_ids": [
+                7251228833
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7251228833.png"
+            },
+            {
+              "name": "Cursed Dual Katana 12",
+              "replace_ids": [
+                7158877250
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7158877250.png"
+            },
+            {
+              "name": "Cursed Dual Katana 13",
+              "replace_ids": [
+                7157487174
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7157487174.png"
+            },
+            {
+              "name": "Cursed Dual Katana 14",
+              "replace_ids": [
+                6910301489
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/6910301489.png"
+            },
+            {
+              "name": "Cursed Dual Katana 15",
+              "replace_ids": [
+                6889413208
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/6889413208.png"
+            },
+            {
+              "name": "Cursed Dual Katana 16",
+              "replace_ids": [
+                6889407596
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/6889407596.png"
+            },
+            {
+              "name": "Cursed Dual Katana 17",
+              "replace_ids": [
+                6889406891
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/6889406891.png"
+            },
+            {
+              "name": "Cursed Dual Katana 18",
+              "replace_ids": [
+                6889406585
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/6889406585.png"
+            },
+            {
+              "name": "Cursed Dual Katana 19",
+              "replace_ids": [
+                4963436775
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/4963436775.png"
+            },
+            {
+              "name": "Cursed Dual Katana 20",
+              "replace_ids": [
+                4456661344
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/4456661344.png"
+            },
+            {
+              "name": "Cursed Dual Katana 21",
+              "replace_ids": [
+                2812352733
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/2812352733.png"
+            },
+            {
+              "name": "Cursed Dual Katana 22",
+              "replace_ids": [
+                2043130629
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/2043130629.png"
+            },
+            {
+              "name": "Cursed Dual Katana 23",
+              "replace_ids": [
+                1084996536
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/1084996536.png"
+            },
+            {
+              "name": "Cursed Dual Katana 24",
+              "replace_ids": [
+                1084969783
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/1084969783.png"
+            },
+            {
+              "name": "Cursed Dual Katana 25",
+              "replace_ids": [
+                1038040998
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/1038040998.png"
+            },
+            {
+              "name": "Cursed Dual Katana 26",
+              "replace_ids": [
+                991687067
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/991687067.png"
+            },
+            {
+              "name": "Cursed Dual Katana 27",
+              "replace_ids": [
+                989615068
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/989615068.png"
+            },
+            {
+              "name": "Cursed Dual Katana 28",
+              "replace_ids": [
+                779779034
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/779779034.png"
+            },
+            {
+              "name": "Cursed Dual Katana 29",
+              "replace_ids": [
+                438324460
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/438324460.png"
+            },
+            {
+              "name": "Cursed Dual Katana 30",
+              "replace_ids": [
+                280272015
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/280272015.png"
+            },
+            {
+              "name": "Cursed Dual Katana 31",
+              "replace_ids": [
+                280271998
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/280271998.png"
+            },
+            {
+              "name": "Cursed Dual Katana 32",
+              "replace_ids": [
+                243728166
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/243728166.png"
+            },
+            {
+              "name": "Cursed Dual Katana 33",
+              "replace_ids": [
+                50248571
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/50248571.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Fox Lamp",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Fox Lamp icon",
+              "replace_ids": [
+                135360927855304
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-fox-lamp.png"
+            },
+            {
+              "name": "Fox Lamp 1",
+              "replace_ids": [
+                12934761148
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12934761148.png"
+            },
+            {
+              "name": "Fox Lamp 2",
+              "replace_ids": [
+                13220662317
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13220662317.png"
+            },
+            {
+              "name": "Fox Lamp 3",
+              "replace_ids": [
+                13127698536
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13127698536.png"
+            },
+            {
+              "name": "Fox Lamp 4",
+              "replace_ids": [
+                14701113275
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14701113275.png"
+            },
+            {
+              "name": "Fox Lamp 5",
+              "replace_ids": [
+                13105475853
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13105475853.png"
+            },
+            {
+              "name": "Fox Lamp 6",
+              "replace_ids": [
+                13293819752
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13293819752.png"
+            },
+            {
+              "name": "Fox Lamp 7",
+              "replace_ids": [
+                13291866458
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13291866458.png"
+            },
+            {
+              "name": "Fox Lamp 8",
+              "replace_ids": [
+                14701194543
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14701194543.png"
+            },
+            {
+              "name": "Fox Lamp 9",
+              "replace_ids": [
+                13253625249
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13253625249.png"
+            },
+            {
+              "name": "Fox Lamp 10",
+              "replace_ids": [
+                13317367457
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13317367457.png"
+            },
+            {
+              "name": "Fox Lamp 11",
+              "replace_ids": [
+                13197708167
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13197708167.png"
+            },
+            {
+              "name": "Fox Lamp 12",
+              "replace_ids": [
+                13319830205
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13319830205.png"
+            },
+            {
+              "name": "Fox Lamp 13",
+              "replace_ids": [
+                13203671936
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13203671936.png"
+            },
+            {
+              "name": "Fox Lamp 14",
+              "replace_ids": [
+                12864456089
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12864456089.png"
+            },
+            {
+              "name": "Fox Lamp 15",
+              "replace_ids": [
+                13734357071
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13734357071.png"
+            },
+            {
+              "name": "Fox Lamp 16",
+              "replace_ids": [
+                13195779214
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13195779214.png"
+            },
+            {
+              "name": "Fox Lamp 17",
+              "replace_ids": [
+                13882537594
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13882537594.png"
+            },
+            {
+              "name": "Fox Lamp 18",
+              "replace_ids": [
+                13821091893
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13821091893.png"
+            },
+            {
+              "name": "Fox Lamp 19",
+              "replace_ids": [
+                15244557800
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15244557800.png"
+            },
+            {
+              "name": "Fox Lamp 20",
+              "replace_ids": [
+                15413242359
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15413242359.png"
+            },
+            {
+              "name": "Fox Lamp 21",
+              "replace_ids": [
+                13726398701
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13726398701.png"
+            },
+            {
+              "name": "Fox Lamp 22",
+              "replace_ids": [
+                14794895689
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14794895689.png"
+            },
+            {
+              "name": "Fox Lamp 23",
+              "replace_ids": [
+                14786126866
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14786126866.png"
+            },
+            {
+              "name": "Fox Lamp 24",
+              "replace_ids": [
+                15381484981
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15381484981.png"
+            },
+            {
+              "name": "Fox Lamp 25",
+              "replace_ids": [
+                13673436547
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13673436547.png"
+            },
+            {
+              "name": "Fox Lamp 26",
+              "replace_ids": [
+                15406257291
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15406257291.png"
+            },
+            {
+              "name": "Fox Lamp 27",
+              "replace_ids": [
+                15294120337
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15294120337.png"
+            },
+            {
+              "name": "Fox Lamp 28",
+              "replace_ids": [
+                15405751004
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15405751004.png"
+            },
+            {
+              "name": "Fox Lamp 29",
+              "replace_ids": [
+                15406248033
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15406248033.png"
+            },
+            {
+              "name": "Fox Lamp 30",
+              "replace_ids": [
+                15405768054
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15405768054.png"
+            },
+            {
+              "name": "Fox Lamp 31",
+              "replace_ids": [
+                13106382374
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13106382374.png"
+            },
+            {
+              "name": "Fox Lamp 32",
+              "replace_ids": [
+                15405991412
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15405991412.png"
+            },
+            {
+              "name": "Fox Lamp 33",
+              "replace_ids": [
+                15294104886
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15294104886.png"
+            },
+            {
+              "name": "Fox Lamp 34",
+              "replace_ids": [
+                14794442335
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14794442335.png"
+            },
+            {
+              "name": "Fox Lamp 35",
+              "replace_ids": [
+                13195785094
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13195785094.png"
+            },
+            {
+              "name": "Fox Lamp 36",
+              "replace_ids": [
+                13105182309
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13105182309.png"
+            },
+            {
+              "name": "Fox Lamp 37",
+              "replace_ids": [
+                13164685009
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13164685009.png"
+            },
+            {
+              "name": "Fox Lamp 38",
+              "replace_ids": [
+                13127731107
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13127731107.png"
+            },
+            {
+              "name": "Fox Lamp 39",
+              "replace_ids": [
+                18850052598
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18850052598.png"
+            },
+            {
+              "name": "Fox Lamp 40",
+              "replace_ids": [
+                12859407730
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12859407730.png"
+            },
+            {
+              "name": "Fox Lamp 41",
+              "replace_ids": [
+                16861434900
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16861434900.png"
+            },
+            {
+              "name": "Fox Lamp 42",
+              "replace_ids": [
+                18837213899
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18837213899.png"
+            },
+            {
+              "name": "Fox Lamp 43",
+              "replace_ids": [
+                18849987841
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18849987841.png"
+            },
+            {
+              "name": "Fox Lamp 44",
+              "replace_ids": [
+                7556244791
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7556244791.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Rumble",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Rumble icon",
+              "replace_ids": [
+                96990014888749
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-rumble.png"
+            },
+            {
+              "name": "Rumble 1",
+              "replace_ids": [
+                14352739780
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14352739780.png"
+            },
+            {
+              "name": "Rumble 2",
+              "replace_ids": [
+                14427468585
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14427468585.png"
+            },
+            {
+              "name": "Rumble 3",
+              "replace_ids": [
+                14470935606
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14470935606.png"
+            },
+            {
+              "name": "Rumble 4",
+              "replace_ids": [
+                14721909120
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14721909120.png"
+            },
+            {
+              "name": "Rumble 5",
+              "replace_ids": [
+                16383559934
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16383559934.png"
+            },
+            {
+              "name": "Rumble 6",
+              "replace_ids": [
+                16383878887
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16383878887.png"
+            },
+            {
+              "name": "Rumble 7",
+              "replace_ids": [
+                17342340583
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/17342340583.png"
+            },
+            {
+              "name": "Rumble 8",
+              "replace_ids": [
+                17364111941
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/17364111941.png"
+            },
+            {
+              "name": "Rumble 9",
+              "replace_ids": [
+                17364401779
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/17364401779.png"
+            },
+            {
+              "name": "Rumble 10",
+              "replace_ids": [
+                71471618778959
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/71471618778959.png"
+            },
+            {
+              "name": "Rumble 11",
+              "replace_ids": [
+                78782332163556
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/78782332163556.png"
+            },
+            {
+              "name": "Rumble 12",
+              "replace_ids": [
+                79461874362356
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/79461874362356.png"
+            },
+            {
+              "name": "Rumble 13",
+              "replace_ids": [
+                86903646779267
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/86903646779267.png"
+            },
+            {
+              "name": "Rumble 14",
+              "replace_ids": [
+                88289634653079
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/88289634653079.png"
+            },
+            {
+              "name": "Rumble 15",
+              "replace_ids": [
+                91539616764412
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/91539616764412.png"
+            },
+            {
+              "name": "Rumble 16",
+              "replace_ids": [
+                94015318068210
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/94015318068210.png"
+            },
+            {
+              "name": "Rumble 17",
+              "replace_ids": [
+                96998842146836
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/96998842146836.png"
+            },
+            {
+              "name": "Rumble 18",
+              "replace_ids": [
+                99772488668007
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/99772488668007.png"
+            },
+            {
+              "name": "Rumble 19",
+              "replace_ids": [
+                100571332175047
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/100571332175047.png"
+            },
+            {
+              "name": "Rumble 20",
+              "replace_ids": [
+                113675608287321
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/113675608287321.png"
+            },
+            {
+              "name": "Rumble 21",
+              "replace_ids": [
+                114952357150614
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/114952357150614.png"
+            },
+            {
+              "name": "Rumble 22",
+              "replace_ids": [
+                115494876749527
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/115494876749527.png"
+            },
+            {
+              "name": "Rumble 23",
+              "replace_ids": [
+                118871974425451
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/118871974425451.png"
+            },
+            {
+              "name": "Rumble 24",
+              "replace_ids": [
+                129319692481270
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/129319692481270.png"
+            },
+            {
+              "name": "Rumble 25",
+              "replace_ids": [
+                137281692937476
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/137281692937476.png"
+            },
+            {
+              "name": "Rumble 26",
+              "replace_ids": [
+                139325041620499
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/139325041620499.png"
+            },
+            {
+              "name": "Rumble 27",
+              "replace_ids": [
+                72657975438361
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/72657975438361.png"
+            },
+            {
+              "name": "Rumble 28",
+              "replace_ids": [
+                13812380680
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13812380680.png"
+            },
+            {
+              "name": "Rumble 29",
+              "replace_ids": [
+                13894904991
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13894904991.png"
+            },
+            {
+              "name": "Rumble 30",
+              "replace_ids": [
+                89131671480537
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/89131671480537.png"
+            },
+            {
+              "name": "Rumble 31",
+              "replace_ids": [
+                12910517614
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12910517614.png"
+            },
+            {
+              "name": "Rumble 32",
+              "replace_ids": [
+                12937384056
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12937384056.png"
+            },
+            {
+              "name": "Rumble 33",
+              "replace_ids": [
+                12970362815
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12970362815.png"
+            },
+            {
+              "name": "Rumble 34",
+              "replace_ids": [
+                13167798001
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13167798001.png"
+            },
+            {
+              "name": "Rumble 35",
+              "replace_ids": [
+                13823747213
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13823747213.png"
+            },
+            {
+              "name": "Rumble 36",
+              "replace_ids": [
+                14056923414
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14056923414.png"
+            },
+            {
+              "name": "Rumble 37",
+              "replace_ids": [
+                14425152774
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14425152774.png"
+            },
+            {
+              "name": "Rumble 38",
+              "replace_ids": [
+                14476638898
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14476638898.png"
+            },
+            {
+              "name": "Rumble 39",
+              "replace_ids": [
+                14917792289
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14917792289.png"
+            },
+            {
+              "name": "Rumble 40",
+              "replace_ids": [
+                16320187941
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16320187941.png"
+            },
+            {
+              "name": "Rumble 41",
+              "replace_ids": [
+                88779624092255
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/88779624092255.png"
+            },
+            {
+              "name": "Rumble 42",
+              "replace_ids": [
+                89395428051155
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/89395428051155.png"
+            },
+            {
+              "name": "Rumble 43",
+              "replace_ids": [
+                100362600024123
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/100362600024123.png"
+            },
+            {
+              "name": "Rumble 44",
+              "replace_ids": [
+                130697110768685
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/130697110768685.png"
+            },
+            {
+              "name": "Rumble 45",
+              "replace_ids": [
+                132211451409220
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/132211451409220.png"
+            },
+            {
+              "name": "Rumble 46",
+              "replace_ids": [
+                137576132490819
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/137576132490819.png"
+            },
+            {
+              "name": "Rumble 47",
+              "replace_ids": [
+                13142624551
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13142624551.png"
+            },
+            {
+              "name": "Rumble 48",
+              "replace_ids": [
+                14659078044
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14659078044.png"
+            },
+            {
+              "name": "Rumble 49",
+              "replace_ids": [
+                18429702573
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18429702573.png"
+            },
+            {
+              "name": "Rumble 50",
+              "replace_ids": [
+                18429815762
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18429815762.png"
+            },
+            {
+              "name": "Rumble 51",
+              "replace_ids": [
+                18429841152
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18429841152.png"
+            },
+            {
+              "name": "Rumble 52",
+              "replace_ids": [
+                73360856126268
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/73360856126268.png"
+            },
+            {
+              "name": "Rumble 53",
+              "replace_ids": [
+                75567018777414
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/75567018777414.png"
+            },
+            {
+              "name": "Rumble 54",
+              "replace_ids": [
+                89920322709000
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/89920322709000.png"
+            },
+            {
+              "name": "Rumble 55",
+              "replace_ids": [
+                94171428088612
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/94171428088612.png"
+            },
+            {
+              "name": "Rumble 56",
+              "replace_ids": [
+                95780839420133
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/95780839420133.png"
+            },
+            {
+              "name": "Rumble 57",
+              "replace_ids": [
+                97122288828323
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/97122288828323.png"
+            },
+            {
+              "name": "Rumble 58",
+              "replace_ids": [
+                97207245988572
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/97207245988572.png"
+            },
+            {
+              "name": "Rumble 59",
+              "replace_ids": [
+                110931244887804
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/110931244887804.png"
+            },
+            {
+              "name": "Rumble 60",
+              "replace_ids": [
+                118296714916230
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/118296714916230.png"
+            },
+            {
+              "name": "Rumble 61",
+              "replace_ids": [
+                125591955573838
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/125591955573838.png"
+            },
+            {
+              "name": "Rumble 62",
+              "replace_ids": [
+                137327635435748
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/137327635435748.png"
+            },
+            {
+              "name": "Rumble 63",
+              "replace_ids": [
+                139968635569467
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/139968635569467.png"
+            },
+            {
+              "name": "Rumble 64",
+              "replace_ids": [
+                12622311066
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12622311066.png"
+            },
+            {
+              "name": "Rumble 65",
+              "replace_ids": [
+                74648226365974
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/74648226365974.png"
+            },
+            {
+              "name": "Rumble 66",
+              "replace_ids": [
+                83653647942593
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/83653647942593.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Portal",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Portal icon",
+              "replace_ids": [
+                105129273008870
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/icons-portal.png"
+            },
+            {
+              "name": "Portal 1",
+              "replace_ids": [
+                11505401455
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11505401455.png"
+            },
+            {
+              "name": "Portal 2",
+              "replace_ids": [
+                11505415155
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11505415155.png"
+            },
+            {
+              "name": "Portal 3",
+              "replace_ids": [
+                11505409366
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11505409366.png"
+            },
+            {
+              "name": "Portal 4",
+              "replace_ids": [
+                11595826769
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11595826769.png"
+            },
+            {
+              "name": "Portal 5",
+              "replace_ids": [
+                117532095992545
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/117532095992545.png"
+            },
+            {
+              "name": "Portal 6",
+              "replace_ids": [
+                118566471732674
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/118566471732674.png"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "name": "Shared by several weapons",
+          "expanded": false,
+          "children": [
+            {
+              "name": "Shared by several weapons 1",
+              "replace_ids": [
+                18771266258
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18771266258.png"
+            },
+            {
+              "name": "Shared by several weapons 2",
+              "replace_ids": [
+                18510134527
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18510134527.png"
+            },
+            {
+              "name": "Shared by several weapons 3",
+              "replace_ids": [
+                13395481373
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13395481373.png"
+            },
+            {
+              "name": "Shared by several weapons 4",
+              "replace_ids": [
+                13380253135
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13380253135.png"
+            },
+            {
+              "name": "Shared by several weapons 5",
+              "replace_ids": [
+                13292221548
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13292221548.png"
+            },
+            {
+              "name": "Shared by several weapons 6",
+              "replace_ids": [
+                12991508490
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/12991508490.png"
+            },
+            {
+              "name": "Shared by several weapons 7",
+              "replace_ids": [
+                11759396824
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11759396824.png"
+            },
+            {
+              "name": "Shared by several weapons 8",
+              "replace_ids": [
+                11503727043
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11503727043.png"
+            },
+            {
+              "name": "Shared by several weapons 9",
+              "replace_ids": [
+                11133563100
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11133563100.png"
+            },
+            {
+              "name": "Shared by several weapons 10",
+              "replace_ids": [
+                11026658044
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/11026658044.png"
+            },
+            {
+              "name": "Shared by several weapons 11",
+              "replace_ids": [
+                18758904407
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/18758904407.png"
+            },
+            {
+              "name": "Shared by several weapons 12",
+              "replace_ids": [
+                17651604559
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/17651604559.png"
+            },
+            {
+              "name": "Shared by several weapons 13",
+              "replace_ids": [
+                17651708202
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/17651708202.png"
+            },
+            {
+              "name": "Shared by several weapons 14",
+              "replace_ids": [
+                16861408760
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/16861408760.png"
+            },
+            {
+              "name": "Shared by several weapons 15",
+              "replace_ids": [
+                13681366618
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13681366618.png"
+            },
+            {
+              "name": "Shared by several weapons 16",
+              "replace_ids": [
+                13469932784
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13469932784.png"
+            },
+            {
+              "name": "Shared by several weapons 17",
+              "replace_ids": [
+                7728476044
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7728476044.png"
+            },
+            {
+              "name": "Shared by several weapons 18",
+              "replace_ids": [
+                7168841973
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7168841973.png"
+            },
+            {
+              "name": "Shared by several weapons 19",
+              "replace_ids": [
+                7158479689
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/7158479689.png"
+            },
+            {
+              "name": "Shared by several weapons 20",
+              "replace_ids": [
+                2286297003
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/2286297003.png"
+            },
+            {
+              "name": "Shared by several weapons 21",
+              "replace_ids": [
+                13395479051
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13395479051.png"
+            },
+            {
+              "name": "Shared by several weapons 22",
+              "replace_ids": [
+                99263551915546
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/99263551915546.png"
+            },
+            {
+              "name": "Shared by several weapons 23",
+              "replace_ids": [
+                82873792848141
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/82873792848141.png"
+            },
+            {
+              "name": "Shared by several weapons 24",
+              "replace_ids": [
+                14659557472
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14659557472.png"
+            },
+            {
+              "name": "Shared by several weapons 25",
+              "replace_ids": [
+                13398555541
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13398555541.png"
+            },
+            {
+              "name": "Shared by several weapons 26",
+              "replace_ids": [
+                13127764011
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13127764011.png"
+            },
+            {
+              "name": "Shared by several weapons 27",
+              "replace_ids": [
+                13386858482
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13386858482.png"
+            },
+            {
+              "name": "Shared by several weapons 28",
+              "replace_ids": [
+                13387960381
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13387960381.png"
+            },
+            {
+              "name": "Shared by several weapons 29",
+              "replace_ids": [
+                14884640722
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/14884640722.png"
+            },
+            {
+              "name": "Shared by several weapons 30",
+              "replace_ids": [
+                15244271741
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/15244271741.png"
+            },
+            {
+              "name": "Shared by several weapons 31",
+              "replace_ids": [
+                13681453553
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13681453553.png"
+            },
+            {
+              "name": "Shared by several weapons 32",
+              "replace_ids": [
+                13734332372
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13734332372.png"
+            },
+            {
+              "name": "Shared by several weapons 33",
+              "replace_ids": [
+                13778319879
+              ],
+              "mode": "cdn",
+              "enabled": true,
+              "cdn_url": "https://raw.githubusercontent.com/b2s-awesome/fleasion-assets/main/blox-fruits/vfx/nero/13778319879.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
